@@ -10,7 +10,7 @@
 
 ## Verification status (v1.3.0)
 
-| Platform | Installer (CI, Python 3.9 + 3.13) | Claude Code loads NAE (manual) |
+| Platform | Installer (CI, Python 3.13) | Claude Code loads NAE (manual) |
 |---|---|---|
 | macOS | Tested locally; CI configured | Verified on macOS with Claude Code 2.1.340 (the v1.1 content) |
 | Linux | CI configured | Not yet verified |
