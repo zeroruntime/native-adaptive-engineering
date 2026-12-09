@@ -1,0 +1,8 @@
+# Payload checksums are computed over LF bytes; keep LF on every platform.
+* text=auto eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+VERSION text eol=lf
+LICENSE text eol=lf

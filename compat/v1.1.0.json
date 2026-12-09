@@ -1,0 +1,19 @@
+{
+  "version": "1.1.0",
+  "note": "Checksums of the files installed by NAE v1.1 (no manifest). Used only to recognise a pristine v1.1 installation for upgrade or uninstall.",
+  "files": {
+    "native-engineering/ENGINEERING.md": "5f309a39d844fee7d071e6b0e51418b7ec28601c1c9468360fdf41b61097762e",
+    "native-engineering/SUBAGENT_ROUTING.md": "d402036bf8b9e0f097ac533430437541bccdd86b9f8ecc852c52b6d9b4a1b965",
+    "native-engineering/RESOURCE_MANAGEMENT.md": "1a468c903c6ee9e35c2bf7935765db7cdefa2c7f354e72374ace8cc155d4d90a",
+    "agents/code-explorer.md": "f09ca2edaaea0f230200bac361c9be834175d7000f8c85ee71bccb5a4319befb",
+    "agents/code-reviewer.md": "c9bbdee3488e536e4cabcc9adad492acd2734fcb47c3bf66f7009c6427eb5f12",
+    "agents/code-validator.md": "0cd556c31a96f1030681211b1750efd76e987be69e0b2b49f119c3860928ef95",
+    "agents/commit-pusher.md": "c7641eace2ad2667bc50caaa99916a2fc09abee5efde924c377f4b86e0eb3251",
+    "agents/complex-implementer.md": "77a89cfb3ede5fb67665bf32ce01f41bfcb464172ff3e0b89454daabae3232ef",
+    "agents/critical-reviewer.md": "0f25d21496e637a6115f6c7c2fd5ffe58021a4f9f4c9399a58d869f715037dfa",
+    "agents/deep-explorer.md": "b6717875433767f4ea39017aa8e6c129d48230de141079fe52b3c5424dedd263",
+    "agents/implementer.md": "0707b9f15b1aa477e6dd0c4af0137addf11f295f6794f1d481a7714c72b9b55b",
+    "agents/quick-implementer.md": "599740a6cdf8e6e5bd4680fc14dde520399af28fe40ff11025f44065f3aa8ee5"
+  },
+  "claude_md_block": "# BEGIN native-engineering\n@native-engineering/ENGINEERING.md\n@native-engineering/SUBAGENT_ROUTING.md\n@native-engineering/RESOURCE_MANAGEMENT.md\n# END native-engineering"
+}

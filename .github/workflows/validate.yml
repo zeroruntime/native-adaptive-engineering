@@ -1,0 +1,42 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: ${{ matrix.os }} / Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python: ["3.9", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Compile
+        run: python -m compileall -q install.py uninstall.py nae_installer scripts tests
+      - name: Unit and integration tests
+        run: python -m unittest discover -s tests -v
+      - name: Payload and release metadata
+        run: python scripts/release_check.py --dev
+      - name: Installer smoke test in a temporary config directory
+        shell: bash
+        run: |
+          CFG="$RUNNER_TEMP/nae-smoke/.claude"
+          python install.py install --config-dir "$CFG" --dry-run
+          python install.py install --config-dir "$CFG"
+          python install.py verify --config-dir "$CFG"
+          python install.py install --config-dir "$CFG" | grep -q "Nothing to do"
+          python install.py uninstall --config-dir "$CFG"

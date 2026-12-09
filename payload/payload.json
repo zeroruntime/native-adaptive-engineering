@@ -1,0 +1,83 @@
+{
+  "version": "1.3.0",
+  "files": [
+    {
+      "target": "native-engineering/ENGINEERING.md",
+      "component": "core",
+      "import": true,
+      "sha256": "5f309a39d844fee7d071e6b0e51418b7ec28601c1c9468360fdf41b61097762e"
+    },
+    {
+      "target": "native-engineering/SUBAGENT_ROUTING.md",
+      "component": "core",
+      "import": true,
+      "sha256": "48c2f2cd1d2326685d2336bbb2773ce95ff6a765aab9ba52dc7dab7d60b2403d"
+    },
+    {
+      "target": "native-engineering/RESOURCE_MANAGEMENT.md",
+      "component": "core",
+      "import": true,
+      "sha256": "fec84e0f139e65e2ccabfe7b4fb31f98aec4c02df1d2bed5ad86b6affb7ecfac"
+    },
+    {
+      "target": "native-engineering/RTK_OUTPUT.md",
+      "component": "rtk",
+      "import": true,
+      "sha256": "354c60c08da1f34cfd93863db85efcc28b1ee1316a38604f289fabfc1d444f92"
+    },
+    {
+      "target": "agents/code-explorer.md",
+      "component": "core",
+      "import": false,
+      "sha256": "f09ca2edaaea0f230200bac361c9be834175d7000f8c85ee71bccb5a4319befb"
+    },
+    {
+      "target": "agents/code-reviewer.md",
+      "component": "core",
+      "import": false,
+      "sha256": "c9bbdee3488e536e4cabcc9adad492acd2734fcb47c3bf66f7009c6427eb5f12"
+    },
+    {
+      "target": "agents/code-validator.md",
+      "component": "core",
+      "import": false,
+      "sha256": "0cd556c31a96f1030681211b1750efd76e987be69e0b2b49f119c3860928ef95"
+    },
+    {
+      "target": "agents/commit-pusher.md",
+      "component": "core",
+      "import": false,
+      "sha256": "c7641eace2ad2667bc50caaa99916a2fc09abee5efde924c377f4b86e0eb3251"
+    },
+    {
+      "target": "agents/complex-implementer.md",
+      "component": "core",
+      "import": false,
+      "sha256": "77a89cfb3ede5fb67665bf32ce01f41bfcb464172ff3e0b89454daabae3232ef"
+    },
+    {
+      "target": "agents/critical-reviewer.md",
+      "component": "core",
+      "import": false,
+      "sha256": "0f25d21496e637a6115f6c7c2fd5ffe58021a4f9f4c9399a58d869f715037dfa"
+    },
+    {
+      "target": "agents/deep-explorer.md",
+      "component": "core",
+      "import": false,
+      "sha256": "b6717875433767f4ea39017aa8e6c129d48230de141079fe52b3c5424dedd263"
+    },
+    {
+      "target": "agents/implementer.md",
+      "component": "core",
+      "import": false,
+      "sha256": "0707b9f15b1aa477e6dd0c4af0137addf11f295f6794f1d481a7714c72b9b55b"
+    },
+    {
+      "target": "agents/quick-implementer.md",
+      "component": "core",
+      "import": false,
+      "sha256": "599740a6cdf8e6e5bd4680fc14dde520399af28fe40ff11025f44065f3aa8ee5"
+    }
+  ]
+}
